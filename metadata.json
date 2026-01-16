@@ -1,0 +1,8 @@
+{
+  "name": "VividAI - AI Video Creator",
+  "description": "A high-performance AI Actor video SaaS for TikTok and Instagram ads using Google Veo and Gemini.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
